@@ -867,6 +867,7 @@
             if (error) {
                 console.error('Gagal menarik data dari Supabase:', error.message);
                 updateCloudBadge(false);
+document.getElementById('cloudStatusText').textContent = 'Error: ' + error.message;
                 return false;
             }
             if (Array.isArray(data)) {
